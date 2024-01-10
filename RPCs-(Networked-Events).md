@@ -1,29 +1,3 @@
-# Custom Script Example:
-```csharp
-using UnityEngine;
-using System.Collections;
-using System.Collections.Generic;
-using BracketProto.Modding;
-
-
-[RequireComponent(typeof(SocketView))]
-[RequireComponent(typeof(rpcsender))]
-public class ModClassName : CustomMod{
-  public void ModStart(){
-    //your start function
-  }
-  void Update(){
-    //your update function
-  }
-  public void ReceiveModRPC(ModRPC RPC){
-    //receiving RPCs
-  }
-  public void onplayerspawn(){
-    //called on player join
-  }
-}
-```
- 
 # RPCs (Networked Events)
 ## Sending Data
 To send a modded RPC, use:
