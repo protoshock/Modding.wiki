@@ -33,4 +33,4 @@ To create a mod you’ll need the mod tool and you can find it in the games fold
     - You can do custom post processing, however post processing effects is already applied when on high graphics quality in game: use the "Post Processing" layer
 
 # Mod Loading
-To load a mod, create a `Mods` folder in your protoshock install folder, then place the mod output folder in the `Mods` folder you just made. (ändrad)
+To load a mod, create a `Mods` folder in your protoshock install folder, then place the mod output folder in the `Mods` folder you just made.
